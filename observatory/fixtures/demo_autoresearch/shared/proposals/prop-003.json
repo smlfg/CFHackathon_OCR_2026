@@ -1,0 +1,26 @@
+{
+  "proposal_id": "prop-003",
+  "exp_id": "exp-003",
+  "baseline_exp_id": "exp-000",
+  "agent_id": "agent-a",
+  "state": "rejected",
+  "governance_stage": "statistically_verified",
+  "dataset": "dev",
+  "provenance": "promotion_gate",
+  "delta_final": 0.0009,
+  "ci95": [
+    -0.0061,
+    0.0284
+  ],
+  "sign_test_p": 0.3125,
+  "n_improved": 3,
+  "n_regressed": 1,
+  "regressed_tids": [
+    "table_000"
+  ],
+  "max_tier_drop": -0.0112,
+  "adr_id": "ADR-003",
+  "decided_by": "claude-research-lead",
+  "rationale": "3 wins vs 1 regression (table_000) yields p=0.3125 and CI95 crossing 0. Rejected per promotion gate; negative flip logged.",
+  "decided_at": "2026-11-20T22:40:10Z"
+}

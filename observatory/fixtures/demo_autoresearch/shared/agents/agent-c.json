@@ -1,0 +1,13 @@
+{
+  "agent_id": "agent-c",
+  "axis": "t3-fax-preprocessing",
+  "state": "failed",
+  "current_exp_id": "exp-004",
+  "hypothesis": "Apply unconditional 3x3 median filter on T3 images before VLM inference",
+  "started_at": "2026-11-20T22:32:00Z",
+  "heartbeat_ts": "2026-11-20T22:41:05Z",
+  "elapsed_s": 94.2,
+  "container": "ts-variant-c",
+  "scorer_calls_used": 2,
+  "last_event": "Branch stalled/rejected: median3 erased thin spaces & decimal dots on T3 (CellF1 -0.11)"
+}

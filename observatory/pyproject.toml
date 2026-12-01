@@ -1,0 +1,23 @@
+[project]
+name = "tablesalt-observatory"
+version = "0.1.0"
+description = "Local read-only Research Observatory UI for TableSalt Autoresearch"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "lxml>=5.3.0",
+    "apted>=1.0.3",
+    "pillow>=11.0.0",
+    "numpy>=2.1.0",
+    "httpx>=0.28.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -27,3 +27,17 @@ ocrbench_v2/
 raw/
 predictions/
 metrics/
+
+# Observatory local envs, caches, and build artifacts
+observatory/.venv/
+observatory/.pytest_cache/
+observatory/web/node_modules/
+observatory/web/dist/
+**/__pycache__/
+**/grader_venv/
+.claude/
+.archify/
+
+# Keep demo_autoresearch fixture predictions (needed by ?mode=demo)
+!observatory/fixtures/demo_autoresearch/preds/
+!observatory/fixtures/demo_autoresearch/preds/**

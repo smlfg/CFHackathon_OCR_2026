@@ -1,0 +1,13 @@
+{
+  "agent_id": "agent-a",
+  "axis": "header-and-span-repair",
+  "state": "scoring",
+  "current_exp_id": "exp-006",
+  "hypothesis": "Gate 2-row header split strictly on grouped colspan>1 in row 0 to fix table_016 without regressing table_000",
+  "started_at": "2026-11-20T22:50:00Z",
+  "heartbeat_ts": "2026-11-20T22:55:12Z",
+  "elapsed_s": 312.0,
+  "container": "ts-variant-a",
+  "scorer_calls_used": 4,
+  "last_event": "Evaluating exp-006 on val96 after ADR-003 rejection of exp-003"
+}

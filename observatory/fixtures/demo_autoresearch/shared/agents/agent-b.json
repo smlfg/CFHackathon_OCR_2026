@@ -1,0 +1,13 @@
+{
+  "agent_id": "agent-b",
+  "axis": "number-format-and-dashes",
+  "state": "verified",
+  "current_exp_id": "exp-005",
+  "hypothesis": "Preserve unit suffixes (%) and normalize table-wide int_space separators + Unicode dashes",
+  "started_at": "2026-11-20T22:30:00Z",
+  "heartbeat_ts": "2026-11-20T22:48:10Z",
+  "elapsed_s": 185.4,
+  "container": "ts-variant-b",
+  "scorer_calls_used": 3,
+  "last_event": "exp-002 integrated as baseline; exp-005 queued for promotion check"
+}

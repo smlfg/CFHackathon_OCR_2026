@@ -1,0 +1,24 @@
+{
+  "proposal_id": "prop-004",
+  "exp_id": "exp-005",
+  "baseline_exp_id": "exp-002",
+  "agent_id": "agent-b",
+  "state": "proposed",
+  "governance_stage": "proposed",
+  "dataset": "dev",
+  "provenance": "local_dev",
+  "delta_final": 0.0001,
+  "ci95": [
+    0.0,
+    0.0021
+  ],
+  "sign_test_p": 0.5,
+  "n_improved": 1,
+  "n_regressed": 0,
+  "regressed_tids": [],
+  "max_tier_drop": 0.0,
+  "adr_id": null,
+  "decided_by": null,
+  "rationale": "Awaiting val96 promotion run before lead sign-off (only 1 dev table affected).",
+  "decided_at": null
+}
