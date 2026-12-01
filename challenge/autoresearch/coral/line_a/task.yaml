@@ -1,0 +1,56 @@
+# TableSalt line A (Tesseract autoresearch) — smoke configuration, 1 agent.
+# Dev set lab_dev_a (seed 1000, n 48, Arial). lab_promo / lab_repl_1 are NOT used here.
+task:
+  name: "tablesalt-linea"
+  description: |
+    Improve a table-recognition pipeline. Input: one image of a table. Output: one JSON list of
+    cells {text, r, c, rs, cs} per image. `predict.py <images_dir> <out_dir>` is the entrypoint;
+    keep that contract. Pipeline: preprocess.py (image) -> structure.py (Table Transformer grid)
+    -> ocr.py (Tesseract per cell) -> postprocess.py (cell clean-up).
+
+    Your axis for this run: **post-processing** — edit `postprocess.py` only. Typical defects:
+    stray OCR characters such as `|` `[` `]` at cell edges, inconsistent number formats inside one
+    table, empty cells that should stay empty. Keep signs, units and the table's own number format.
+
+    Score = official TableSalt FINAL = 0.85 x tier-weighted TEDS (T0 .1, T1 .2, T2 .3, T3 .4)
+    + 0.15 x QA accuracy, on a hidden dev set of 48 tables. Higher is better. Each evaluation runs
+    the full pipeline (~3-4 min). Your evaluation budget is small (4); think before you submit.
+    Write one sentence of hypothesis into the commit message of every attempt.
+
+grader:
+  entrypoint: "linea_grader.grader:Grader"
+  setup:
+    - "uv pip install -e ./grader"
+  timeout: 900
+  direction: maximize
+  private:
+    - "/Users/samuelfleig/Projects/01_WORK/tablesalt/data/lab_dev_a"
+  args:
+    dataset: "lab_dev_a"
+    budget: 4
+    run_timeout: 800
+    pipeline_python: "/Users/samuelfleig/Projects/01_WORK/tablesalt/.venv-tatr/bin/python"
+    scorer_python: "/Users/samuelfleig/Projects/01_WORK/tablesalt/.venv/bin/python"
+    scorer: "/Users/samuelfleig/Projects/01_WORK/tablesalt/score_all.py"
+    env:
+      generator: "generate_dataset.py sha256 0da1fbe64e9c66cc (unchanged since 052a638)"
+      scorer: "score_all.py e5a00d7aeb0a1c76, evaluate.py fbbd592a4d60b8c0, eval_qa.py b47d93e8ad6f981f"
+      font: "Arial (/System/Library/Fonts/Supplemental/Arial.ttf + Arial Bold.ttf)"
+      render: "Pillow 13.0.0, FreeType 2.14.3 (.venv, generator side)"
+      pipeline: "Pillow 13.0.0, FreeType 2.14.3, torch 2.15.0, transformers 5.23.0, tesseract 5.5.3"
+      dataset_hash_f4: "295499e98376aa9e (runs/f4_datasets.txt)"
+      host: "Apple M3 Max, macOS"
+
+agents:
+  binding: deepseek-pro
+  count: 1
+  research: false
+  timeout: 1200
+
+run:
+  session: tmux
+  stop:
+    max_real_attempts: 4
+
+workspace:
+  repo_path: "./seed"
