@@ -1,0 +1,30 @@
+<!doctype html><meta charset=utf-8><title>TableSalt OCR leaderboard</title>
+<style>
+ body{font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:2rem;color:#111;background:#fff}
+ h1{margin:0 0 .25rem;font-size:1.5rem} p.sub{margin:0 0 1.5rem;color:#666}
+ table{border-collapse:collapse;width:100%} th,td{padding:.4rem .5rem;border-bottom:1px solid #e6e6e6;text-align:left}
+ th{font-size:.75rem;text-transform:uppercase;letter-spacing:.04em;color:#666;cursor:pointer;user-select:none}
+ td.r,th.r{text-align:right;font-variant-numeric:tabular-nums} .strong{font-weight:600}
+ tr:hover td{background:#fafafa} a{color:#0b62d6;text-decoration:none} a:hover{text-decoration:underline}
+ @media (prefers-color-scheme: dark){body{background:#111;color:#eee} th,td{border-color:#2a2a2a} tr:hover td{background:#1a1a1a} a{color:#6cb6ff}}
+</style>
+<h1>TableSalt OCR leaderboard</h1>
+<p class=sub>1 models · dataset <code>val96</code> · <b>S = 0.85·TEDS_w + 0.15·QA</b> · TEDS_w = T0 10% · T1 20% · T2 30% · T3 40% · tie-break CellF1 · click a model for per-table detail</p>
+<table id=t><thead><tr><th>#</th><th>Model</th><th class=r>B</th><th>Quant</th><th>fmt</th>
+<th class=r>T0</th><th class=r>T1</th><th class=r>T2</th><th class=r>T3</th><th class=r>QA</th>
+<th class=r>CellF1</th><th class=r>FINAL</th><th class=r>s/table</th></tr></thead>
+<tbody><tr><td class=r>1</td><td><a href='runs/mineru2.5-1.2b__val96__9e485ad5.html'>MinerU2.5 1.2B</a></td><td class=r>1.20</td><td>bf16</td><td>auto</td><td class=r>0.986</td><td class=r>0.975</td><td class=r>0.945</td><td class=r>0.963</td><td class=r>0.960</td><td class=r>0.936</td><td class='r strong'>0.9621</td><td class=r>2.3</td></tr></tbody></table>
+<h2>Objective decomposition</h2>
+<table id=d><thead><tr><th>Model</th><th class=r>T0×0.10</th><th class=r>T1×0.20</th><th class=r>T2×0.30</th><th class=r>T3×0.40</th><th class=r>TEDS_w</th><th class=r>0.85×TEDS_w</th>
+<th class=r>QA</th><th class=r>0.15×QA</th><th class=r>S</th></tr></thead>
+<tbody><tr><td>MinerU2.5 1.2B</td><td class=r>0.0986</td><td class=r>0.1949</td><td class=r>0.2835</td><td class=r>0.3853</td><td class=r>0.9623</td><td class=r>0.8180</td><td class=r>0.9604</td><td class=r>0.1441</td><td class='r strong'>0.9620</td></tr></tbody></table>
+
+
+<script>
+document.querySelectorAll('#t th').forEach((th,i)=>th.onclick=()=>{
+ const tb=document.querySelector('#t tbody');const rows=[...tb.rows];
+ const num=!/Model|Quant|fmt/.test(th.textContent);
+ rows.sort((a,b)=>{const x=a.cells[i].textContent.trim(),y=b.cells[i].textContent.trim();
+  return num?(parseFloat(y)||0)-(parseFloat(x)||0):x.localeCompare(y);});
+ tb.append(...rows);});
+</script>

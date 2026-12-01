@@ -27,6 +27,10 @@ One row per scored run. Never edit an old row; add a new one. Numbers come from
 | 2026-11-21 | Enes `tableparser` pur (unseen generalization set) | val96 (96, seed=2) | 0.990 | 0.968 | 0.960 | 0.905 | 0.883 | 0.9336 | ~3.3 | us |
 | 2026-11-21 | Enes `tableparser` + Layer-1 Coherence (`scripts/coherence_postprocess.py`, 0 MB, <1 ms; 4/24 improved, 0 regressed; CellF1 0.9807) | dev (24) | 0.999 | 1.000 | 0.998 | 0.979 | 0.900 | 0.9774 | 2.05 | us |
 | 2026-11-21 | Enes `tableparser` + Layer-1 Coherence (`scripts/coherence_postprocess.py`; **17/96 improved, 0 regressed**; CellF1 0.8467→0.9387) | val96 (96, seed=2) | 0.994 | 0.975 | 0.984 | 0.924 | 0.931 | 0.9551 | ~3.3 | us |
+| 2026-11-21 | PP-Structure (PaddleOCR 3.7 `TableRecognitionPipelineV2`, stock, built-in PP-OCRv4 text) — previously unmeasured | dev (24) | 0.857 | 0.800 | 0.799 | 0.432 | 0.325 | 0.6083 | 6.52 | us |
+| 2026-11-21 | img2table 3.x (`TableExtractor`, borderless on; Tesseract per cell psm 7 like TATR row D) | dev (24) | 0.807 | 0.759 | 0.638 | 0.501 | 0.375 | 0.5868 | 4.42 | us |
+| 2026-11-21 | Docling 2.151.1 toolkit (layout + TableFormer + RapidOCR, CPU, stock), **not** the Docling VLMs | dev (24) | 0.770 | 0.975 | 0.896 | 0.705 | 0.758 | 0.8132 | 2.38 | us |
+| 2026-11-21 | Camelot 2.0 (image → img2pdf lossless → OCRmyPDF deu+eng text layer → lattice, else stream) | dev (24) | 0.730 | 0.279 | 0.120 | 0.175 | 0.200 | 0.2296 | 0.95 | us |
 | | | | | | | | | | | |
 
 ## Notes on method

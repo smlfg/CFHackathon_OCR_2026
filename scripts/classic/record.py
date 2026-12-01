@@ -86,10 +86,12 @@ def main() -> int:
 
     for key, meta in TOOLS.items():
         pred_dir = root / "predictions" / key
+        if not pred_dir.is_dir() and (root / key).is_dir():
+            pred_dir = root / key  # TATR experiment writes to the repo root
         if not pred_dir.is_dir():
             print(f"skip {key}: {pred_dir} missing")
             continue
-        have = len(list(pred_dir.glob("table_*.html")))
+        have = len(list(pred_dir.glob("table_*.html"))) + len(list(pred_dir.glob("table_*.json")))
         if have < len(manifest):
             print(f"skip {key}: only {have}/{len(manifest)} predictions")
             continue
