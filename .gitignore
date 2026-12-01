@@ -1,8 +1,19 @@
 # Python
 .venv/
-.venv-tatr/
+.venv-*/
+**/.venv/
+**/venv/
+**/grader_venv/
 __pycache__/
+**/__pycache__/
 *.pyc
+
+# Tool-local & nested worktrees
+.claude/
+.archify/
+**/node_modules/
+challenge/autoresearch/wt/
+challenge/autoresearch/wt-ts/
 
 # Generated data stays local; only the shipped dev set is tracked.
 data/*
