@@ -1,0 +1,4 @@
+18:44:27 [coral.agent.manager] WARNING: Agent captain-nemo exited (code: 1, classification: no_result), restart #1
+18:45:47 [coral.agent.manager] WARNING: Agent captain-nemo exited (code: 1, classification: no_result), restart #2
+18:47:07 [coral.agent.manager] WARNING: Agent captain-nemo exited (code: 1, classification: no_result), restart #3
+18:47:52 [coral.agent.manager] WARNING: Force exit (second signal)

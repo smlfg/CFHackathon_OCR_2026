@@ -1,0 +1,6 @@
+OMP=1
+tesseract 5.5.0
+py ok
+manifest.json
+table_000
+touch: cannot touch '/repo/x': Read-only file system

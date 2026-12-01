@@ -1,0 +1,11 @@
+# B1 baseline reproduction 2026-11-20T22:54:46Z git=7e0d32b+dirty tesseract 5.5.3 host=M3Max scorer=score_all.py(unchanged)
+## floor tesseract (dev)
+ 1 floor_dev            0.3417 0.3549 0.2667 0.1530      -      -  T0:0.539 T1:0.476 T2:0.256 T3:0.323
+exit 0 wall 105s
+## tatr+tesseract nms0.3 denoise (dev)
+ 1 tatr_dev             0.6608 0.7289 0.2750 0.4966      -      -  T0:0.831 T1:0.877 T2:0.738 T3:0.623
+## floor tesseract (val96)
+ 1 floor_val96          0.3082 0.3082 0.3083 0.0959      -      -  T0:0.483 T1:0.450 T2:0.257 T3:0.232
+exit 0 wall 501s
+## tatr+tesseract nms0.3 denoise (val96)
+ 1 tatr_val96           0.6173 0.6733 0.3000 0.4811      -      -  T0:0.849 T1:0.855 T2:0.669 T3:0.541

@@ -1,0 +1,11 @@
+val200 wall=15.58s cpu=203.84s {"team": "val200", "final": 0.9957, "teds_weighted": 0.9979, "qa_accuracy": 0.983, "cell_f1": 0.9932, "per_tier": {"T0": 1.0, "T1": 1.0, "T2": 0.9969, "T3": 0.9971}}
+lab_r3000 wall=7.90s cpu=101.5s {"team": "lab_r3000", "final": 0.9969, "teds_weighted": 0.9993, "qa_accuracy": 0.9833, "cell_f1": 0.9959, "per_tier": {"T0": 0.9999, "T1": 1.0, "T2": 0.9998, "T3": 0.9984}}
+lab_r3101 wall=8.70s cpu=103.35s {"team": "lab_r3101", "final": 0.9985, "teds_weighted": 0.9993, "qa_accuracy": 0.9938, "cell_f1": 0.9972, "per_tier": {"T0": 1.0, "T1": 1.0, "T2": 1.0, "T3": 0.9984}}
+lab_r3102 wall=7.73s cpu=97.45s {"team": "lab_r3102", "final": 0.994, "teds_weighted": 0.9962, "qa_accuracy": 0.9812, "cell_f1": 0.991, "per_tier": {"T0": 0.9999, "T1": 1.0, "T2": 0.9925, "T3": 0.9963}}
+lab_r3103 wall=7.64s cpu=98.13s {"team": "lab_r3103", "final": 0.9973, "teds_weighted": 0.999, "qa_accuracy": 0.9875, "cell_f1": 0.9953, "per_tier": {"T0": 1.0, "T1": 1.0, "T2": 0.9999, "T3": 0.9976}}
+lab_r3104 wall=7.50s cpu=99.11s {"team": "lab_r3104", "final": 0.9961, "teds_weighted": 0.9988, "qa_accuracy": 0.9812, "cell_f1": 0.9948, "per_tier": {"T0": 1.0, "T1": 0.9999, "T2": 0.9999, "T3": 0.997}}
+lab_promo wall=9.68s cpu=127.39s {"team": "lab_promo", "final": 0.9937, "teds_weighted": 0.9969, "qa_accuracy": 0.975, "cell_f1": 0.9925, "per_tier": {"T0": 1.0, "T1": 1.0, "T2": 0.9931, "T3": 0.9976}}
+lab_r3201 wall=14.63s {"team": "lab_r3201", "final": 0.997, "teds_weighted": 0.9991, "qa_accuracy": 0.9854, "cell_f1": 0.9947, "per_tier": {"T0": 1.0, "T1": 1.0, "T2": 1.0, "T3": 0.9977}}
+lab_r3202 wall=12.61s {"team": "lab_r3202", "final": 0.9977, "teds_weighted": 0.9992, "qa_accuracy": 0.9896, "cell_f1": 0.9959, "per_tier": {"T0": 1.0, "T1": 1.0, "T2": 0.9999, "T3": 0.9979}}
+lab_r3301 {"team": "lab_r3301", "final": 0.9968, "teds_weighted": 0.9985, "qa_accuracy": 0.9875, "cell_f1": 0.9931, "per_tier": {"T0": 1.0, "T1": 0.9998, "T2": 0.9998, "T3": 0.9964}}
+lab_r3302 {"team": "lab_r3302", "final": 0.9958, "teds_weighted": 0.9984, "qa_accuracy": 0.9812, "cell_f1": 0.9939, "per_tier": {"T0": 0.9998, "T1": 1.0, "T2": 1.0, "T3": 0.996}}

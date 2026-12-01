@@ -1,0 +1,15 @@
+# F4 datasets 2026-11-20T23:10:35Z git=c4422f2+dirty generate_dataset.py sha=0da1fbe64e9c66cc font=Arial
+lab_dev_a seed=1000 n=48 exit=0 wall=3s tables=48 hash=295499e98376aa9e
+lab_dev_b seed=1001 n=48 exit=0 wall=2s tables=48 hash=a8573bb7e7cf14b3
+lab_dev_c seed=1002 n=48 exit=0 wall=2s tables=48 hash=0a315a5f1c53a22b
+lab_promo seed=7001 n=120 exit=0 wall=7s tables=120 hash=07fafc842f5bf90f
+lab_repl_1 seed=8001 n=120 exit=0 wall=5s tables=120 hash=1f25999497265873
+## determinism: regenerate lab_promo
+lab_promo byte-identical: YES (     494 files)
+## sanity: regenerate official dev (seed 42, n 24) with Arial, compare to data/dev
+dev reproduced byte-identical: NO (24 differing of      102)
+## render gap: GT files identical, only images differ
+pillow=13.0.0 freetype=2.14.3
+tatr+tesseract on regenerated dev42:
+ 1 tatr_dev42           0.6989 0.7663 0.3167 0.5328      -      -  T0:0.830 T1:0.879 T2:0.747 T3:0.709
+(official data/dev: 0.6608, see b1_baselines.txt)

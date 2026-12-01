@@ -1,0 +1,91 @@
+{
+ "gt": "/Users/samuelfleig/Projects/01_WORK/tablesalt/data/lab_r3104",
+ "n": 96,
+ "final_a": 0.9961,
+ "final_b": 0.9852,
+ "delta": -0.0109,
+ "ci95": [
+  -0.0264,
+  0.0002
+ ],
+ "p_le0": 0.9675,
+ "per_tier": {
+  "T0": -0.0002,
+  "T1": 0.0001,
+  "T2": -0.012,
+  "T3": -0.013
+ },
+ "per_style": {
+  "borderless": -0.0091,
+  "grid": -0.0098,
+  "hlines": 0.0001
+ },
+ "improved": 6,
+ "worsened": 16,
+ "negative_flips": [
+  {
+   "id": "table_003",
+   "tier": "T3",
+   "style": "grid",
+   "a": 0.9991,
+   "b": 0.6866
+  },
+  {
+   "id": "table_004",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9974
+  },
+  {
+   "id": "table_011",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9971
+  },
+  {
+   "id": "table_020",
+   "tier": "T0",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9987
+  },
+  {
+   "id": "table_023",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9962
+  },
+  {
+   "id": "table_026",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9978
+  },
+  {
+   "id": "table_032",
+   "tier": "T0",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9983
+  },
+  {
+   "id": "table_050",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.7152
+  },
+  {
+   "id": "table_058",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9989
+  }
+ ],
+ "qa_delta": -11
+}

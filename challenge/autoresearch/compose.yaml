@@ -1,0 +1,49 @@
+# Technical setup only. Experiment design (program.md, axes) lives elsewhere.
+# Run from this directory:  docker compose up -d
+#
+# Mounts per variant container:
+#   /repo    tablesalt repo, READ-ONLY (scorer + data/dev; agents never edit it)
+#   /work    own writable workspace (workspaces/<variant>)
+#   /shared  shared layout: baseline/ proposals/ adr/  (judge writes baseline/adr)
+#   auth.json  host OpenCode credentials, READ-ONLY, not copied into the image
+x-variant: &variant
+  image: tablesalt-variant:dev
+  build: .
+  init: true
+  cpus: 1
+  mem_limit: 1g
+  environment:
+    OMP_THREAD_LIMIT: "1"
+  volumes:
+    - ../../:/repo:ro
+    - ./shared:/shared
+    - ${HOME}/.local/share/opencode/auth.json:/home/agent/.local/share/opencode/auth.json:ro
+
+services:
+  variant-a:
+    <<: *variant
+    container_name: ts-variant-a
+    hostname: variant-a
+    volumes:
+      - ../../:/repo:ro
+      - ./shared:/shared
+      - ./workspaces/a:/work
+      - ${HOME}/.local/share/opencode/auth.json:/home/agent/.local/share/opencode/auth.json:ro
+  variant-b:
+    <<: *variant
+    container_name: ts-variant-b
+    hostname: variant-b
+    volumes:
+      - ../../:/repo:ro
+      - ./shared:/shared
+      - ./workspaces/b:/work
+      - ${HOME}/.local/share/opencode/auth.json:/home/agent/.local/share/opencode/auth.json:ro
+  variant-c:
+    <<: *variant
+    container_name: ts-variant-c
+    hostname: variant-c
+    volumes:
+      - ../../:/repo:ro
+      - ./shared:/shared
+      - ./workspaces/c:/work
+      - ${HOME}/.local/share/opencode/auth.json:/home/agent/.local/share/opencode/auth.json:ro

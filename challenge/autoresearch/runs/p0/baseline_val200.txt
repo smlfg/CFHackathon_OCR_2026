@@ -1,0 +1,224 @@
+table_001 done 0.78s
+table_003 done 0.79s
+table_011 done 0.80s
+table_004 done 0.84s
+table_005 done 0.89s
+table_000 done 0.91s
+table_007 done 0.92s
+table_002 done 1.00s
+table_006 done 1.05s
+table_010 done 1.18s
+table_009 done 1.27s
+table_008 done 1.28s
+table_016 done 0.67s
+table_014 done 0.83s
+table_013 done 0.88s
+table_012 done 0.90s
+table_015 done 0.88s
+table_020 done 0.79s
+table_018 done 1.00s
+table_023 done 0.68s
+table_019 done 1.10s
+table_021 done 1.05s
+table_017 done 1.44s
+table_028 done 0.63s
+table_027 done 0.73s
+table_025 done 0.90s
+table_022 done 1.26s
+table_026 done 1.04s
+table_030 done 0.83s
+table_029 done 0.96s
+table_024 done 1.32s
+table_031 done 0.95s
+table_035 done 0.66s
+table_034 done 0.73s
+table_032 done 1.02s
+table_037 done 0.69s
+table_038 done 0.78s
+table_033 done 1.17s
+table_044 done 0.46s
+table_040 done 0.73s
+table_036 done 1.14s
+table_046 done 0.67s
+table_042 done 0.92s
+table_039 done 1.11s
+table_041 done 1.07s
+table_047 done 0.72s
+table_048 done 0.72s
+table_043 done 1.15s
+table_049 done 0.67s
+table_050 done 0.71s
+table_051 done 0.73s
+table_045 done 1.17s
+table_054 done 0.56s
+table_052 done 0.98s
+table_056 done 0.70s
+table_059 done 0.58s
+table_057 done 0.87s
+table_055 done 1.01s
+table_053 done 1.13s
+table_064 done 0.55s
+table_058 done 1.09s
+table_062 done 1.00s
+table_060 done 1.17s
+table_065 done 0.73s
+table_066 done 0.83s
+table_061 done 1.34s
+table_063 done 1.30s
+table_068 done 0.79s
+table_067 done 1.12s
+table_070 done 0.92s
+table_072 done 0.75s
+table_073 done 0.76s
+table_075 done 0.72s
+table_071 done 1.14s
+table_069 done 1.27s
+table_076 done 0.86s
+table_079 done 0.77s
+table_078 done 0.85s
+table_074 done 1.25s
+table_082 done 0.68s
+table_080 done 0.85s
+table_081 done 0.82s
+table_086 done 0.62s
+table_083 done 0.81s
+table_085 done 0.81s
+table_084 done 0.92s
+table_088 done 0.69s
+table_077 done 1.57s
+table_090 done 0.59s
+table_087 done 0.83s
+table_089 done 0.99s
+table_091 done 0.85s
+table_095 done 0.67s
+table_097 done 0.61s
+table_098 done 0.53s
+table_101 done 0.56s
+table_096 done 0.81s
+table_092 done 1.11s
+table_099 done 0.77s
+table_094 done 1.19s
+table_093 done 1.32s
+table_104 done 0.57s
+table_102 done 0.78s
+table_107 done 0.58s
+table_103 done 0.85s
+table_100 done 1.25s
+table_105 done 0.91s
+table_109 done 0.74s
+table_111 done 0.65s
+table_110 done 0.81s
+table_112 done 0.71s
+table_108 done 1.07s
+table_113 done 0.79s
+table_106 done 1.25s
+table_116 done 0.62s
+table_114 done 0.72s
+table_117 done 0.74s
+table_118 done 0.72s
+table_115 done 0.94s
+table_120 done 0.77s
+table_119 done 0.91s
+table_121 done 0.84s
+table_123 done 0.77s
+table_122 done 0.92s
+table_126 done 0.84s
+table_127 done 0.89s
+table_125 done 1.02s
+table_129 done 0.76s
+table_128 done 0.94s
+table_131 done 0.72s
+table_124 done 1.26s
+table_130 done 0.92s
+table_134 done 0.74s
+table_132 done 0.90s
+table_133 done 0.81s
+table_139 done 0.77s
+table_138 done 0.87s
+table_136 done 1.04s
+table_137 done 0.98s
+table_135 done 1.19s
+table_141 done 1.05s
+table_146 done 0.80s
+table_144 done 0.88s
+table_143 done 1.09s
+table_140 done 1.24s
+table_147 done 0.68s
+table_150 done 0.65s
+table_142 done 1.38s
+table_151 done 0.72s
+table_145 done 1.38s
+table_148 done 0.99s
+table_154 done 0.61s
+table_149 done 1.03s
+table_153 done 0.72s
+table_152 done 0.86s
+table_156 done 0.85s
+table_157 done 0.80s
+table_160 done 0.64s
+table_155 done 1.16s
+table_164 done 0.68s
+table_158 done 1.07s
+table_159 done 1.06s
+table_161 done 0.87s
+table_165 done 0.73s
+table_162 done 0.98s
+table_163 done 1.05s
+table_166 done 0.88s
+table_168 done 0.93s
+table_169 done 0.97s
+table_167 done 1.06s
+table_170 done 0.84s
+table_171 done 0.84s
+table_176 done 0.65s
+table_173 done 0.85s
+table_174 done 1.13s
+table_177 done 0.85s
+table_175 done 1.23s
+table_178 done 1.04s
+table_181 done 0.82s
+table_180 done 0.88s
+table_172 done 1.55s
+table_179 done 1.02s
+table_185 done 0.79s
+table_184 done 0.93s
+table_182 done 1.13s
+table_188 done 0.62s
+table_183 done 1.14s
+table_186 done 1.01s
+table_191 done 0.68s
+table_194 done 0.71s
+table_190 done 0.93s
+table_193 done 0.97s
+table_187 done 1.41s
+table_189 done 1.30s
+table_192 done 1.16s
+table_195 done 0.97s
+table_198 done 0.86s
+table_199 done 0.69s
+table_197 done 1.04s
+table_196 done 1.21s
+200 tables in 15.7s (0.08s/table wall, 12 workers), fallbacks: 0
+
+FINAL 0.9957  TEDSw 0.9979  QA 0.9830  CellF1 0.9932  TEDS-S 0.9993
+per tier  T0:1.000 T1:1.000 T2:0.997 T3:0.997
+per style grid:0.999 hlines:0.997 borderless:0.999
+0.91 s/table (per worker), wall 15.7s, fallbacks 0
+       72.30 real       228.31 user        16.09 sys
+           188678144  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             2543407  page reclaims
+                3774  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1243  voluntary context switches
+              427691  involuntary context switches
+       1194687059733  instructions retired
+        209115461026  cycles elapsed
+            40780568  peak memory footprint

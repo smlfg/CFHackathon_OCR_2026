@@ -1,0 +1,7 @@
+#!/bin/zsh
+# PATH shim: CORAL calls plain `opencode`; run the real binary inside a Seatbelt profile.
+# Axis comes from CORAL_AXIS (set when launching `coral start`). Logged for audit.
+AX=${CORAL_AXIS:?CORAL_AXIS not set}; D=${0:A:h}
+sed "s/@AXIS@/$AX/" $D/agent.sb.in > /tmp/coral_agent_$AX.sb
+echo "$(date +%FT%T) axis=$AX pid=$$ args=${1:-}" >> $D/shim.log
+exec /usr/bin/sandbox-exec -f /tmp/coral_agent_$AX.sb /Users/samuelfleig/.local/bin/opencode "$@"

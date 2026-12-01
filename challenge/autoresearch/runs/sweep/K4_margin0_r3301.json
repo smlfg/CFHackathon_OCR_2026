@@ -1,0 +1,35 @@
+{
+ "gt": "/Users/samuelfleig/Projects/01_WORK/tablesalt/data/lab_r3301",
+ "n": 96,
+ "final_a": 0.9968,
+ "final_b": 0.997,
+ "delta": 0.0002,
+ "ci95": [
+  -0.0001,
+  0.0004
+ ],
+ "p_le0": 0.0706,
+ "per_tier": {
+  "T0": 0.0,
+  "T1": 0.0002,
+  "T2": -0.0001,
+  "T3": 0.0005
+ },
+ "per_style": {
+  "borderless": 0.0001,
+  "grid": 0.0002,
+  "hlines": 0.0001
+ },
+ "improved": 8,
+ "worsened": 3,
+ "negative_flips": [
+  {
+   "id": "table_018",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9972
+  }
+ ],
+ "qa_delta": 0
+}

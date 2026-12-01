@@ -1,0 +1,10 @@
+18:44:32 [coral.agent.manager] WARNING: Agent captain-nemo exited (code: 1, classification: no_result), restart #1
+18:45:57 [coral.agent.manager] WARNING: Agent captain-nemo exited (code: 1, classification: no_result), restart #2
+18:47:17 [coral.agent.manager] WARNING: Agent captain-nemo exited (code: 1, classification: no_result), restart #3
+Started 1 agent(s):
+  captain-nemo: PID 73493 @ /Users/samuelfleig/Projects/01_WORK/tablesalt/challenge/autoresearch/wt-ts/challenge/autoresearch/coral/ts_C/results/tablesalt-ts-c/2026-11-21_184259/agents/captain-nemo
+
+Run directory: /Users/samuelfleig/Projects/01_WORK/tablesalt/challenge/autoresearch/wt-ts/challenge/autoresearch/coral/ts_C/results/tablesalt-ts-c/2026-11-21_184259
+Logs:          /Users/samuelfleig/Projects/01_WORK/tablesalt/challenge/autoresearch/wt-ts/challenge/autoresearch/coral/ts_C/results/tablesalt-ts-c/2026-11-21_184259/.coral/public/logs
+
+Monitoring agents...

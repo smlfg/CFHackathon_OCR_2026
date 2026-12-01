@@ -1,0 +1,18 @@
+{
+ "agent_id": "agent-B",
+ "axis": "ocr+voting",
+ "model": "minimax-coding-plan/MiniMax-M3",
+ "state": "idle",
+ "heartbeat_ts": "2026-11-21T17:47:07Z",
+ "scorer_calls_used": 0,
+ "budget": 4,
+ "tokens": {
+  "input": 0,
+  "output": 0,
+  "reasoning": 0,
+  "cache_read": 0,
+  "steps": 0
+ },
+ "last_event": "",
+ "hypotheses_md": ""
+}

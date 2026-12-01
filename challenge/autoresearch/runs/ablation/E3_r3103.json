@@ -1,0 +1,294 @@
+{
+ "gt": "/Users/samuelfleig/Projects/01_WORK/tablesalt/data/lab_r3103",
+ "n": 96,
+ "final_a": 0.9973,
+ "final_b": 0.9683,
+ "delta": -0.0289,
+ "ci95": [
+  -0.036,
+  -0.022
+ ],
+ "p_le0": 1.0,
+ "per_tier": {
+  "T0": -0.002,
+  "T1": -0.0023,
+  "T2": -0.0038,
+  "T3": -0.0043
+ },
+ "per_style": {
+  "borderless": -0.0031,
+  "grid": -0.0035,
+  "hlines": -0.0027
+ },
+ "improved": 0,
+ "worsened": 48,
+ "negative_flips": [
+  {
+   "id": "table_001",
+   "tier": "T1",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9982
+  },
+  {
+   "id": "table_004",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9924
+  },
+  {
+   "id": "table_007",
+   "tier": "T3",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9933
+  },
+  {
+   "id": "table_014",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9906
+  },
+  {
+   "id": "table_016",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.996
+  },
+  {
+   "id": "table_018",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9895
+  },
+  {
+   "id": "table_021",
+   "tier": "T1",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9919
+  },
+  {
+   "id": "table_022",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9943
+  },
+  {
+   "id": "table_025",
+   "tier": "T1",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9971
+  },
+  {
+   "id": "table_027",
+   "tier": "T3",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9988
+  },
+  {
+   "id": "table_030",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9961
+  },
+  {
+   "id": "table_033",
+   "tier": "T1",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9926
+  },
+  {
+   "id": "table_034",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9966
+  },
+  {
+   "id": "table_039",
+   "tier": "T3",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9929
+  },
+  {
+   "id": "table_042",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9955
+  },
+  {
+   "id": "table_043",
+   "tier": "T3",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9941
+  },
+  {
+   "id": "table_044",
+   "tier": "T0",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9922
+  },
+  {
+   "id": "table_045",
+   "tier": "T1",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9975
+  },
+  {
+   "id": "table_046",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9932
+  },
+  {
+   "id": "table_047",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.985
+  },
+  {
+   "id": "table_049",
+   "tier": "T1",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9949
+  },
+  {
+   "id": "table_050",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9922
+  },
+  {
+   "id": "table_053",
+   "tier": "T1",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9889
+  },
+  {
+   "id": "table_054",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9929
+  },
+  {
+   "id": "table_057",
+   "tier": "T1",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9933
+  },
+  {
+   "id": "table_059",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9952
+  },
+  {
+   "id": "table_060",
+   "tier": "T0",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9938
+  },
+  {
+   "id": "table_061",
+   "tier": "T1",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9966
+  },
+  {
+   "id": "table_064",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9889
+  },
+  {
+   "id": "table_068",
+   "tier": "T0",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9938
+  },
+  {
+   "id": "table_073",
+   "tier": "T1",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9957
+  },
+  {
+   "id": "table_074",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9926
+  },
+  {
+   "id": "table_076",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9985
+  },
+  {
+   "id": "table_077",
+   "tier": "T1",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9977
+  },
+  {
+   "id": "table_082",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9958
+  },
+  {
+   "id": "table_083",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9973
+  },
+  {
+   "id": "table_084",
+   "tier": "T0",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9955
+  },
+  {
+   "id": "table_090",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9919
+  }
+ ],
+ "qa_delta": -83
+}

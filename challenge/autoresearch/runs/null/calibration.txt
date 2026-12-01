@@ -1,0 +1,5 @@
+paired SE (n=96, small effects, 8 Paare): median 0.00054  range 0.00031-0.00117
+n= 96: SE 0.00054  MDE(alpha .05 einseitig, power .8 -> 2.49 SE) = 0.0013
+n=120: SE 0.00048  MDE(alpha .05 einseitig, power .8 -> 2.49 SE) = 0.0012
+n=240: SE 0.00034  MDE(alpha .05 einseitig, power .8 -> 2.49 SE) = 0.0008
+unpaired: Baseline-FINAL ueber 9 Seeds (n=96) sd 0.0013, range 0.994-0.9985  -> ungepaarte Vergleiche brauchen >= 0.0045

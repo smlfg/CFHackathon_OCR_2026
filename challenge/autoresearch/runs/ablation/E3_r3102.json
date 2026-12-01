@@ -1,0 +1,252 @@
+{
+ "gt": "/Users/samuelfleig/Projects/01_WORK/tablesalt/data/lab_r3102",
+ "n": 96,
+ "final_a": 0.994,
+ "final_b": 0.9686,
+ "delta": -0.0254,
+ "ci95": [
+  -0.0328,
+  -0.0185
+ ],
+ "p_le0": 1.0,
+ "per_tier": {
+  "T0": -0.0014,
+  "T1": -0.0019,
+  "T2": -0.003,
+  "T3": -0.0032
+ },
+ "per_style": {
+  "borderless": -0.0032,
+  "grid": -0.0023,
+  "hlines": -0.0016
+ },
+ "improved": 0,
+ "worsened": 41,
+ "negative_flips": [
+  {
+   "id": "table_002",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9964
+  },
+  {
+   "id": "table_005",
+   "tier": "T1",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9986
+  },
+  {
+   "id": "table_006",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9949
+  },
+  {
+   "id": "table_008",
+   "tier": "T0",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9949
+  },
+  {
+   "id": "table_009",
+   "tier": "T1",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9953
+  },
+  {
+   "id": "table_010",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9939
+  },
+  {
+   "id": "table_012",
+   "tier": "T0",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9958
+  },
+  {
+   "id": "table_013",
+   "tier": "T1",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.998
+  },
+  {
+   "id": "table_016",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9988
+  },
+  {
+   "id": "table_017",
+   "tier": "T1",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9919
+  },
+  {
+   "id": "table_018",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9968
+  },
+  {
+   "id": "table_022",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9969
+  },
+  {
+   "id": "table_025",
+   "tier": "T1",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9847
+  },
+  {
+   "id": "table_028",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9971
+  },
+  {
+   "id": "table_029",
+   "tier": "T1",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9955
+  },
+  {
+   "id": "table_031",
+   "tier": "T3",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.995
+  },
+  {
+   "id": "table_034",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9962
+  },
+  {
+   "id": "table_035",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9957
+  },
+  {
+   "id": "table_036",
+   "tier": "T0",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9921
+  },
+  {
+   "id": "table_039",
+   "tier": "T3",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9936
+  },
+  {
+   "id": "table_041",
+   "tier": "T1",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9904
+  },
+  {
+   "id": "table_044",
+   "tier": "T0",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9949
+  },
+  {
+   "id": "table_046",
+   "tier": "T2",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9967
+  },
+  {
+   "id": "table_050",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9805
+  },
+  {
+   "id": "table_051",
+   "tier": "T3",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9953
+  },
+  {
+   "id": "table_060",
+   "tier": "T0",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9948
+  },
+  {
+   "id": "table_075",
+   "tier": "T3",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9974
+  },
+  {
+   "id": "table_076",
+   "tier": "T0",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9975
+  },
+  {
+   "id": "table_078",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9989
+  },
+  {
+   "id": "table_083",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9968
+  },
+  {
+   "id": "table_086",
+   "tier": "T2",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9833
+  },
+  {
+   "id": "table_090",
+   "tier": "T2",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9943
+  }
+ ],
+ "qa_delta": -74
+}

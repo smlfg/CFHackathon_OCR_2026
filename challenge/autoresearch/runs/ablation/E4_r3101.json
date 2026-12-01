@@ -1,0 +1,63 @@
+{
+ "gt": "/Users/samuelfleig/Projects/01_WORK/tablesalt/data/lab_r3101",
+ "n": 96,
+ "final_a": 0.9985,
+ "final_b": 0.9975,
+ "delta": -0.001,
+ "ci95": [
+  -0.0021,
+  -0.0001
+ ],
+ "p_le0": 1.0,
+ "per_tier": {
+  "T0": 0.0,
+  "T1": 0.0,
+  "T2": 0.0,
+  "T3": -0.001
+ },
+ "per_style": {
+  "borderless": -0.0003,
+  "grid": -0.0003,
+  "hlines": -0.0002
+ },
+ "improved": 0,
+ "worsened": 7,
+ "negative_flips": [
+  {
+   "id": "table_007",
+   "tier": "T3",
+   "style": "hlines",
+   "a": 1.0,
+   "b": 0.9977
+  },
+  {
+   "id": "table_023",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9975
+  },
+  {
+   "id": "table_035",
+   "tier": "T3",
+   "style": "borderless",
+   "a": 1.0,
+   "b": 0.9956
+  },
+  {
+   "id": "table_039",
+   "tier": "T3",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.994
+  },
+  {
+   "id": "table_051",
+   "tier": "T3",
+   "style": "grid",
+   "a": 1.0,
+   "b": 0.9977
+  }
+ ],
+ "qa_delta": -2
+}

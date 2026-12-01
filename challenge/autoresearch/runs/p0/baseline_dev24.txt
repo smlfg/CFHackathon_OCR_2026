@@ -1,0 +1,48 @@
+table_005 done 0.74s
+table_004 done 0.79s
+table_011 done 0.79s
+table_001 done 0.86s
+table_008 done 0.87s
+table_010 done 1.05s
+table_000 done 1.10s
+table_009 done 1.14s
+table_002 done 1.21s
+table_007 done 1.25s
+table_015 done 0.60s
+table_016 done 0.61s
+table_006 done 1.59s
+table_003 done 1.60s
+table_014 done 0.83s
+table_013 done 0.86s
+table_017 done 0.69s
+table_019 done 0.67s
+table_022 done 0.56s
+table_012 done 1.29s
+table_020 done 0.86s
+table_018 done 1.07s
+table_023 done 0.88s
+table_021 done 1.13s
+24 tables in 2.7s (0.11s/table wall, 12 workers), fallbacks: 0
+
+FINAL 0.9998  TEDSw 0.9998  QA 1.0000  CellF1 0.9987  TEDS-S 1.0000
+per tier  T0:1.000 T1:1.000 T2:1.000 T3:0.999
+per style grid:1.000 hlines:1.000 borderless:1.000
+0.96 s/table (per worker), wall 2.7s, fallbacks 0
+        9.46 real        28.57 user         2.74 sys
+           130023424  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              367950  page reclaims
+                1600  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 416  voluntary context switches
+               70641  involuntary context switches
+        132037000580  instructions retired
+         23672144643  cycles elapsed
+            40518424  peak memory footprint

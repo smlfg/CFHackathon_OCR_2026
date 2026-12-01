@@ -1,0 +1,5 @@
+1.19.3
+[0m
+> build · MiniMax-M3.1-Flash
+[0m
+bereit

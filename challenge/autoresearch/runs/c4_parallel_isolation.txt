@@ -1,0 +1,3 @@
+workspaces: a,b,c parallel, FINAL identisch 0.3410 (TEDSw 0.3571, QA 0.2500, CellF1 0.1507)
+shared/proposals schreibbar aus Container b; /repo read-only (touch -> Read-only file system)
+compose services: ts-variant-a/b/c up, je cpus=1 mem=1g

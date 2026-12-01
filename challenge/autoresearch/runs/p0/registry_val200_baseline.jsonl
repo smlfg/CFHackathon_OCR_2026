@@ -1,0 +1,72 @@
+{"id": "table_003", "tier": "T3", "style": "grid", "r": 4, "c": 2, "gt": "18 762", "pred": "18 752", "cls": "text"}
+{"id": "table_011", "tier": "T3", "style": "borderless", "r": 4, "c": 4, "gt": "28.809,31", "pred": "28.809,34", "cls": "text"}
+{"id": "table_011", "tier": "T3", "style": "borderless", "r": 8, "c": 4, "gt": "34.792,71", "pred": "34.792,74", "cls": "text"}
+{"id": "table_015", "tier": "T3", "style": "grid", "r": 10, "c": 3, "gt": "58,326.65", "pred": "98,326.65", "cls": "text"}
+{"id": "table_027", "tier": "T3", "style": "grid", "r": 4, "c": 3, "gt": "51.053,31", "pred": "51.053,34", "cls": "text"}
+{"id": "table_031", "tier": "T3", "style": "hlines", "r": 7, "c": 4, "gt": "97.591,22", "pred": "9.791,22", "cls": "text"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 0, "c": 6, "gt": "2026", "pred": null, "cls": "structural-shift"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 1, "c": 5, "gt": "32,908.39", "pred": "329,083,949,147.67", "cls": "text"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 1, "c": 6, "gt": "49,147.67", "pred": null, "cls": "structural-shift"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 2, "c": 6, "gt": "", "pred": null, "cls": "structural-shift"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 3, "c": 5, "gt": "\u2014", "pred": "\u2013", "cls": "text"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 4, "c": 4, "gt": "n/a", "pred": "", "cls": "text"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 4, "c": 6, "gt": "60,216.38", "pred": null, "cls": "structural-shift"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 5, "c": 2, "gt": "(4,693.14)", "pred": "-4,693.14", "cls": "text"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 5, "c": 5, "gt": "\u2014", "pred": "\u2013", "cls": "text"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 6, "c": 4, "gt": "\u2014", "pred": "", "cls": "text"}
+{"id": "table_034", "tier": "T2", "style": "hlines", "r": 6, "c": 6, "gt": "18,277.29", "pred": null, "cls": "structural-shift"}
+{"id": "table_035", "tier": "T3", "style": "borderless", "r": 6, "c": 1, "gt": "10,800.81", "pred": "10,800.84", "cls": "text"}
+{"id": "table_039", "tier": "T3", "style": "grid", "r": 2, "c": 3, "gt": "(5.166,08)", "pred": "(5.186,08)", "cls": "text"}
+{"id": "table_039", "tier": "T3", "style": "grid", "r": 5, "c": 4, "gt": "6.044,31", "pred": "6.044,34", "cls": "text"}
+{"id": "table_039", "tier": "T3", "style": "grid", "r": 8, "c": 2, "gt": "(9.210,30)", "pred": "(9.216,30)", "cls": "text"}
+{"id": "table_051", "tier": "T3", "style": "grid", "r": 2, "c": 6, "gt": "54,151 kg", "pred": "54,151", "cls": "text"}
+{"id": "table_055", "tier": "T3", "style": "hlines", "r": 6, "c": 5, "gt": "57 312", "pred": "7 312", "cls": "text"}
+{"id": "table_055", "tier": "T3", "style": "hlines", "r": 8, "c": 2, "gt": "71 816", "pred": "71 846", "cls": "text"}
+{"id": "table_059", "tier": "T3", "style": "borderless", "r": 6, "c": 1, "gt": "13,217", "pred": "43,217", "cls": "text"}
+{"id": "table_063", "tier": "T3", "style": "grid", "r": 7, "c": 4, "gt": "75.271,49", "pred": "75.274,49", "cls": "text"}
+{"id": "table_063", "tier": "T3", "style": "grid", "r": 9, "c": 1, "gt": "79.332,92", "pred": "73.332,92", "cls": "text"}
+{"id": "table_063", "tier": "T3", "style": "grid", "r": 11, "c": 5, "gt": "50.196,71", "pred": "196,71", "cls": "text"}
+{"id": "table_083", "tier": "T3", "style": "borderless", "r": 2, "c": 3, "gt": "86,195.31 kg", "pred": "86,195.31", "cls": "text"}
+{"id": "table_083", "tier": "T3", "style": "borderless", "r": 9, "c": 1, "gt": "17,712.85 kg", "pred": "17,712.85", "cls": "text"}
+{"id": "table_087", "tier": "T3", "style": "grid", "r": 7, "c": 2, "gt": "55,922.20", "pred": "5,922.20", "cls": "text"}
+{"id": "table_094", "tier": "T2", "style": "hlines", "r": 8, "c": 5, "gt": "54.511,55", "pred": "94.511,55", "cls": "text"}
+{"id": "table_095", "tier": "T3", "style": "borderless", "r": 4, "c": 2, "gt": "67,461", "pred": "67,464", "cls": "text"}
+{"id": "table_099", "tier": "T3", "style": "grid", "r": 6, "c": 2, "gt": "41,280.29", "pred": "44,280.29", "cls": "text"}
+{"id": "table_107", "tier": "T3", "style": "borderless", "r": 2, "c": 2, "gt": "47,121", "pred": "47,124", "cls": "text"}
+{"id": "table_115", "tier": "T3", "style": "hlines", "r": 2, "c": 1, "gt": "-4,414", "pred": "4,414", "cls": "text"}
+{"id": "table_119", "tier": "T3", "style": "borderless", "r": 8, "c": 2, "gt": "10,266.76", "pred": "40,266.76", "cls": "text"}
+{"id": "table_123", "tier": "T3", "style": "grid", "r": 2, "c": 3, "gt": "96 399", "pred": "9 639 ms", "cls": "text"}
+{"id": "table_127", "tier": "T3", "style": "hlines", "r": 6, "c": 6, "gt": "13.090,05", "pred": "43.090,05", "cls": "text"}
+{"id": "table_129", "tier": "T1", "style": "grid", "r": 8, "c": 4, "gt": "58.778,47", "pred": "98.778,47", "cls": "text"}
+{"id": "table_131", "tier": "T3", "style": "borderless", "r": 5, "c": 2, "gt": "-6 447", "pred": "6 447", "cls": "text"}
+{"id": "table_135", "tier": "T3", "style": "grid", "r": 4, "c": 4, "gt": "75.275,51", "pred": "7.275,51", "cls": "text"}
+{"id": "table_135", "tier": "T3", "style": "grid", "r": 6, "c": 2, "gt": "97.117,05", "pred": "97.417,05", "cls": "text"}
+{"id": "table_135", "tier": "T3", "style": "grid", "r": 7, "c": 5, "gt": "13.760,26 ms", "pred": "13.760,26", "cls": "text"}
+{"id": "table_135", "tier": "T3", "style": "grid", "r": 10, "c": 3, "gt": "25.996,77", "pred": "(25.996,77)", "cls": "text"}
+{"id": "table_135", "tier": "T3", "style": "grid", "r": 11, "c": 3, "gt": "52.277,99", "pred": "2.277,99", "cls": "text"}
+{"id": "table_143", "tier": "T3", "style": "borderless", "r": 11, "c": 1, "gt": "11.874,12", "pred": "14.874,12", "cls": "text"}
+{"id": "table_143", "tier": "T3", "style": "borderless", "r": 11, "c": 3, "gt": "11.586,81", "pred": "11.586,84", "cls": "text"}
+{"id": "table_151", "tier": "T3", "style": "hlines", "r": 1, "c": 3, "gt": "17 560 kg", "pred": "17 580 kg", "cls": "text"}
+{"id": "table_151", "tier": "T3", "style": "hlines", "r": 6, "c": 2, "gt": "38 531", "pred": "38 534", "cls": "text"}
+{"id": "table_155", "tier": "T3", "style": "borderless", "r": 8, "c": 3, "gt": "1,088.11", "pred": "1,088.41", "cls": "text"}
+{"id": "table_155", "tier": "T3", "style": "borderless", "r": 10, "c": 5, "gt": "71,351.18", "pred": "71,354.18", "cls": "text"}
+{"id": "table_163", "tier": "T3", "style": "hlines", "r": 2, "c": 3, "gt": "72.712,35", "pred": "72.742,35", "cls": "text"}
+{"id": "table_167", "tier": "T3", "style": "borderless", "r": 7, "c": 2, "gt": "29.239,87", "pred": "28.239,87", "cls": "text"}
+{"id": "table_171", "tier": "T3", "style": "grid", "r": 2, "c": 2, "gt": "36,211", "pred": "36,214", "cls": "text"}
+{"id": "table_171", "tier": "T3", "style": "grid", "r": 5, "c": 3, "gt": "66,540", "pred": "86,540", "cls": "text"}
+{"id": "table_171", "tier": "T3", "style": "grid", "r": 5, "c": 5, "gt": "51,971", "pred": "51,974", "cls": "text"}
+{"id": "table_171", "tier": "T3", "style": "grid", "r": 8, "c": 1, "gt": "6,268", "pred": "5,268", "cls": "text"}
+{"id": "table_171", "tier": "T3", "style": "grid", "r": 9, "c": 2, "gt": "73,359", "pred": "73,358", "cls": "text"}
+{"id": "table_171", "tier": "T3", "style": "grid", "r": 9, "c": 3, "gt": "-4,787", "pred": "4,787", "cls": "text"}
+{"id": "table_175", "tier": "T3", "style": "hlines", "r": 2, "c": 6, "gt": "88.940,18", "pred": "88.940,48", "cls": "text"}
+{"id": "table_175", "tier": "T3", "style": "hlines", "r": 7, "c": 6, "gt": "24.926,91", "pred": "24.926,94", "cls": "text"}
+{"id": "table_175", "tier": "T3", "style": "hlines", "r": 9, "c": 6, "gt": "50.721,12", "pred": "721,12", "cls": "text"}
+{"id": "table_179", "tier": "T3", "style": "borderless", "r": 2, "c": 2, "gt": "52.513,19", "pred": "2.513,19", "cls": "text"}
+{"id": "table_179", "tier": "T3", "style": "borderless", "r": 5, "c": 2, "gt": "78.920,25", "pred": "78.926,25", "cls": "text"}
+{"id": "table_183", "tier": "T3", "style": "grid", "r": 2, "c": 3, "gt": "19,851.71", "pred": "19,851.74", "cls": "text"}
+{"id": "table_183", "tier": "T3", "style": "grid", "r": 4, "c": 1, "gt": "-359.03", "pred": "359.03", "cls": "text"}
+{"id": "table_187", "tier": "T3", "style": "hlines", "r": 1, "c": 1, "gt": "59.859,41", "pred": "59.859,44", "cls": "text"}
+{"id": "table_187", "tier": "T3", "style": "hlines", "r": 5, "c": 6, "gt": "94.563,28", "pred": "4.563,28", "cls": "text"}
+{"id": "table_187", "tier": "T3", "style": "hlines", "r": 6, "c": 4, "gt": "19.190,67", "pred": "49.190,67", "cls": "text"}
+{"id": "table_187", "tier": "T3", "style": "hlines", "r": 10, "c": 5, "gt": "90.554,31", "pred": "554,31", "cls": "text"}
+{"id": "table_195", "tier": "T3", "style": "grid", "r": 6, "c": 5, "gt": "(6.715,19)", "pred": "(6.715,49)", "cls": "text"}

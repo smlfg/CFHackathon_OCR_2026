@@ -1,0 +1,10 @@
+lab_r3000 seed=3000 n=96 hash=46c1c6161efe137f
+lab_r3101 seed=3101 n=96 hash=47d292af6e32a1f1
+lab_r3102 seed=3102 n=96 hash=556f5a62778816cf
+lab_r3103 seed=3103 n=96 hash=932e6b96bcc7b1cb
+lab_r3104 seed=3104 n=96 hash=fa047049e8629ebc
+generator sha256 0da1fbe64e9c66cc git 052a638; Pillow 13.0.0; FreeType 2.14.3; font Arial
+lab_r3201 seed=3201 n=96 hash=71acc9eb30f00d4a (round set, replaces exposed 3101/3102)
+lab_r3202 seed=3202 n=96 hash=ef988333994fe512 (round set, replaces exposed 3101/3102)
+lab_r3301 seed=3301 n=96 hash=716159ef68704ff4 (ROUND set; 3201/3202 exposed in iso-test 2)
+lab_r3302 seed=3302 n=96 hash=79d8b74951d546cd (ROUND set; 3201/3202 exposed in iso-test 2)

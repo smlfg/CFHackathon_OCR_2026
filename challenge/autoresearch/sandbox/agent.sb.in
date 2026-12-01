@@ -1,0 +1,13 @@
+(version 1)
+(allow default)
+; 1) whole tablesalt project is off-limits (GT, generator, other worktrees, runs, other axes)
+(deny file-read* file-write* (subpath "/Users/samuelfleig/Projects/01_WORK/tablesalt"))
+; 2) re-allow only what the agent needs: its own CORAL run, the pipeline venv, the grader source
+(allow file-read* file-write*
+  (subpath "/Users/samuelfleig/Projects/01_WORK/tablesalt/challenge/autoresearch/wt-ts/challenge/autoresearch/coral/ts_@AXIS@/results"))
+(allow file-read* (subpath "/Users/samuelfleig/Projects/01_WORK/tablesalt/.venv-lab")
+                  (subpath "/Users/samuelfleig/Projects/01_WORK/tablesalt/challenge/autoresearch/wt-ts/challenge/autoresearch/coral/grader")
+                  (literal "/Users/samuelfleig/Projects/01_WORK/tablesalt")
+                  (literal "/Users/samuelfleig/Projects/01_WORK/tablesalt/challenge"))
+; 3) CORAL private copies stay closed even inside the own run (last rule wins)
+(deny file-read* file-write* (regex #"/\.coral/private(/|$)"))
