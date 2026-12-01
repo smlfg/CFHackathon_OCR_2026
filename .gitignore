@@ -32,3 +32,16 @@ metrics/
 out_eval/
 *.log.json
 .pytest_cache/
+
+# CORAL run state, venvs, and regenerable synthetic seed sample (lab_r3000, seed=3000, n=96)
+challenge/autoresearch/coral/ts_*/results/
+challenge/autoresearch/coral/ts_*/results_*/
+challenge/autoresearch/coral/seed/sample/images/
+challenge/autoresearch/coral/seed/sample/gt/
+challenge/autoresearch/coral/seed/sample/baseline_preds/
+**/grader_venv/
+**/.venv/
+**/node_modules/
+.claude/
+.archify/
+out_eval/
